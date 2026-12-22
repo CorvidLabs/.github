@@ -40,7 +40,6 @@ a cross-implementation conformance harness, and a browser demo.
 ## Find us
 
 [The hub](https://corvidlabs.xyz/) ·
-[Trust board](https://corvidlabs.xyz/trust/) ·
 [Discord](https://discord.gg/mQGPQy5fnd) ·
 [Repositories](https://github.com/orgs/CorvidLabs/repositories)
 
